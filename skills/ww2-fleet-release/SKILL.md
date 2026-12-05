@@ -13,7 +13,7 @@ description: 发布「二战舰队」项目的五个公开仓库（ww2-fleet-cor
 | `ww2-fleet-midway` | 中途岛展览与舰队对决 | <https://animagus32.github.io/ww2-fleet-midway/> |
 | `ww2-fleet-denmark` | 丹麦海峡展览与交战回放 | <https://animagus32.github.io/ww2-fleet-denmark/> |
 | `ww2-fleet-yamato` | 大和号单舰与双底模版 | <https://animagus32.github.io/ww2-fleet-yamato/> |
-| `ww2-fleet-orchard` | 诺曼底果园沙盘、坦克展览与对战 | <https://animagus32.github.io/ww2-fleet-orchard/> |
+| `ww2-tank-battle` | 诺曼底果园沙盘、坦克展览与对战 | <https://animagus32.github.io/ww2-tank-battle/> |
 
 ## 发布流程
 
@@ -37,7 +37,7 @@ rtk python3 tools/split/publish.py --visibility public --assets exhibits --skip-
 发布后核对：
 
 ```sh
-gh repo list animagus32 --limit 10 --json name --jq '.[].name | select(startswith("ww2-fleet"))'
+gh repo list animagus32 --limit 10 --json name --jq '.[].name | select(startswith("ww2-"))'
 gh api repos/animagus32/ww2-fleet-core/pages --jq '"\(.status) \(.html_url)"'
 curl -s -o /dev/null -w "%{http_code}\n" https://animagus32.github.io/ww2-fleet-yamato/yamato.html
 ```
