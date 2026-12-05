@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title data-en="WWII Fleets">二战舰队</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="lib/i18n/language.css">
+    <style>
+        main{max-width:52rem;margin:auto;padding:clamp(24px,6vw,64px) 20px;color:#23302e;background:#f7f5ee}
+        nav{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:14px;margin-top:24px}
+        nav a{display:block;padding:18px;color:inherit;text-decoration:none;border:1px solid #acb3a9;background:#faf8f1}
+        nav a:hover,nav a:focus-visible{background:#e4e4d7}
+        nav strong,nav span{display:block}
+        nav span{font-size:.9rem;margin-top:.35rem;color:#435755}
+        p.lead{margin:18px 0 0;line-height:1.7;color:#3c4c4a}
+        h2{margin:38px 0 0;font-size:1.1rem}
+        ul.repos{margin:12px 0 0;padding-left:1.1rem;line-height:1.9}
+        ul.repos a{color:#2c4a46}
+        footer{margin-top:42px;font-size:.85rem;color:#5c6b69}
+    </style>
+    <script defer src="lib/i18n/bind.js" data-language-page></script>
+</head>
+<body>
+    <main>
+        <div class="home-heading"><h1 data-en="WWII Fleets">二战舰队</h1><button type="button" class="language-switch" data-language-switch lang="en" aria-label="Switch to English" hidden>English</button></div>
+        <p class="lead" data-en="Four scene repositories share one browser kernel. Each scene runs on its own, with its own models, tests and offline exhibits.">四个场景仓库共用同一套浏览器内核。每个场景都能独立运行，自带模型、测试与离线展品。</p>
+        <nav aria-label="场景" data-en-aria-label="Scenes">
+            <a href="https://animagus32.github.io/ww2-fleet-midway/"><strong data-en="WWII Fleets · Midway">二战舰队 · 中途岛</strong><span data-en="Midway, June 1942: a three-dimensional exhibit of Akagi and Yorktown, carrier aircraft and flight deck operations, plus a replayable single-player fleet duel.">1942 年 6 月中途岛：赤城号与约克城号三维展览、舰载机与甲板作业展示，以及可回放的单人舰队对决。</span></a>
+            <a href="https://animagus32.github.io/ww2-fleet-denmark/"><strong data-en="WWII Fleets · Denmark Strait">二战舰队 · 丹麦海峡</strong><span data-en="The Denmark Strait, 24 May 1941: a model exhibit of Hood, Prince of Wales, Prinz Eugen and Bismarck, plus a battle replay that follows the historical timeline.">1941 年 5 月 24 日丹麦海峡：胡德、威尔士亲王、欧根亲王与俾斯麦的模型展览，以及按时间轴播放的交战回放。</span></a>
+            <a href="https://animagus32.github.io/ww2-fleet-yamato/"><strong data-en="WWII Fleets · Yamato">二战舰队 · 大和号</strong><span data-en="Yamato as she was in April 1945: close views of the bridge, forward deck, stern and waterline, a side-by-side comparison with Haruna at the same scale, and a version merged from two source models.">1945 年 4 月最终型的大和号：舰桥、前甲板、舰艉与水线近景，与榛名号同尺度并航对照，以及两份来源模型合建的版本。</span></a>
+            <a href="https://animagus32.github.io/ww2-tank-battle/"><strong data-en="WWII Tank Battle · Normandy Orchard">二战坦克大战 · 诺曼底果园</strong><span data-en="Playable 3D WWII tank battle in the browser: 10 tanks across 4 nations (US/DE/SU/IT), 2 switchable Normandy battlefields, real-engine Web Audio synthesis, a 10-tank 3D exhibit, and a 54-second orchard encounter.">1944 年夏诺曼底：浏览器即玩的 3D 坦克对战（美/德/苏/意 4 阵营 10 款坦克、2 张可切换战场、实车引擎 Web Audio 实时合成）、10 车三维装甲展览与 54 秒果园遭遇沙盘。</span></a>
+        </nav>
+        <h2 data-en="Repositories">仓库</h2>
+        <ul class="repos">
+            <li><a href="https://github.com/animagus32/ww2-fleet-core">animagus32/ww2-fleet-core</a> — <span data-en="this repository: shared kernel, i18n and the project index">本仓库：共享内核、多语言与项目首页</span></li>
+            <li><a href="https://github.com/animagus32/ww2-fleet-midway">animagus32/ww2-fleet-midway</a> — <span>1942 年 6 月中途岛：赤城号与约克城号三维展览、舰载机与甲板作业展示，以及可回放的单人舰队对决。</span></li>
+            <li><a href="https://github.com/animagus32/ww2-fleet-denmark">animagus32/ww2-fleet-denmark</a> — <span>1941 年 5 月 24 日丹麦海峡：胡德、威尔士亲王、欧根亲王与俾斯麦的模型展览，以及按时间轴播放的交战回放。</span></li>
+            <li><a href="https://github.com/animagus32/ww2-fleet-yamato">animagus32/ww2-fleet-yamato</a> — <span>1945 年 4 月最终型的大和号：舰桥、前甲板、舰艉与水线近景，与榛名号同尺度并航对照，以及两份来源模型合建的版本。</span></li>
+            <li><a href="https://github.com/animagus32/ww2-tank-battle">animagus32/ww2-tank-battle</a> — <span>1944 年夏诺曼底：浏览器即玩的 3D 坦克对战（美/德/苏/意 4 阵营 10 款坦克、2 张可切换战场、实车引擎 Web Audio 实时合成）、10 车三维装甲展览与 54 秒果园遭遇沙盘。</span></li>
+        </ul>
+        <p class="lead" style="margin-top:12px" data-en="Read the repositories in English or 中文；每个场景页右上角也可切换语言。">各仓库的说明有中英文两版；每个场景页右上角也可切换语言。</p>
+        <h2 data-en="Modelling notes">建模说明</h2>
+        <ul class="repos">
+            <li><a href="https://github.com/animagus32/ww2-fleet-core/blob/main/海战场景选题.md">Scene selection and archival index</a> · <a href="https://github.com/animagus32/ww2-fleet-core/blob/main/海战场景选题.zh-CN.md">中文</a></li>
+<li><a href="https://github.com/animagus32/ww2-fleet-core/blob/main/tools/blender/ww2-naval-scenes.md">Naval scene archive notes</a> · <a href="https://github.com/animagus32/ww2-fleet-core/blob/main/tools/blender/ww2-naval-scenes.zh-CN.md">中文</a></li>
+        </ul>
+        <footer>
+            <p data-en="Sources, credits and licences are listed in each repository.">史料来源、署名与许可见各仓库说明。</p>
+        </footer>
+    </main>
+</body>
+</html>
