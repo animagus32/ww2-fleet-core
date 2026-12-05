@@ -36,6 +36,6 @@ make check                       # Python、Node 测试和 Git diff 空白符检
 
 ## 内核同步
 
-- 内核快照版本：core-582f63ca0751；逐文件哈希见 `vendor/core-manifest.json`。
+- 内核快照版本：core-0a359d7dffcb；逐文件哈希见 `vendor/core-manifest.json`。
 - 升级内核：先在项目工作区改内核 → 重新物化本仓库 → 跑 `make check` → 发布。
 - 本仓库的页面若引用其他场景的页面，使用 `https://animagus32.github.io/<仓库名>/` 形式的绝对地址。
