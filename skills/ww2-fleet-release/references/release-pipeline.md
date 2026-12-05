@@ -70,7 +70,7 @@ python3 tools/split/build.py --core-version <sha> # 写入内核版本号
 
 `.blend` 原生工程和渲染短片体积大，**不进 Git 仓库**，改由 Release 附件分发；附件清单写在 `dist/publish/_assets/<仓库名>/sources.md`。
 
-`--assets exhibits` 只传离线展品（约 490MB），是当前的选择。`--assets all` 会追加 `.blend` 与 `.mp4`（体积约 1.63GB）。
+`--assets exhibits` 只传离线展品（8 份，约 497MB），是当前的选择。`--assets all` 会追加 `.blend` 与 `.mp4`（34 个文件，约 1.6GB）。
 
 ## 跨仓引用
 
@@ -96,3 +96,4 @@ Pages 不渲染 Markdown。索引页要链文档时，链 GitHub 的 blob 地址
 | 页面 404 | 该页所属仓库的 `gh-pages` 没推上去，或 `make run` 没起服务 |
 | `push_main` 拒绝强推 | 远端历史比预期长，人工确认后再推 |
 | 展品与仓库不一致 | `make exhibits` 没跑或跑在错误目录；`split-verify` 会比对导出结果 |
+| 发布后仓库停在 `gh-pages` 分支 | `push_pages_branch` 若边遍历目录边删除，漏下的未跟踪文件会挡住 `git checkout main`。脚本已改为先把目录项取成列表再删，并强制切回 `main`；`build.py` 物化前也会先 `git checkout -f main`。若仓库已卡在该分支，手动执行 `git -C dist/publish/<仓库名> checkout -f main` 修复 |

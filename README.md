@@ -60,6 +60,13 @@ The modelling notes record the archival basis, the reconstruction choices and th
 | Scene selection and archival index | [English](海战场景选题.md) | [中文](海战场景选题.zh-CN.md) |
 | Naval scene archive notes | [English](tools/blender/ww2-naval-scenes.md) | [中文](tools/blender/ww2-naval-scenes.zh-CN.md) |
 
+## Task skills
+
+Two skills ship with this repository. They are written in Chinese, because they address collaborators and agents working in the project workspace. They record the modelling method and the release pipeline so that a new contributor or an agent can pick up the same procedure.
+
+- [WWII naval modelling](skills/ww2-naval-modeling/SKILL.md) — Create or refine the exterior models of Second World War warships and carrier aircraft: check the period, the subtype and the archival photographs, then deliver a rebuildable asset with a before-and-after comparison from the same camera.
+- [WWII fleet release](skills/ww2-fleet-release/SKILL.md) — Publish the five public repositories: the split manifest, the kernel snapshot, the offline exhibits, the Pages site and the Release assets, plus the bilingual documentation rules and the verification gates.
+
 ## Kernel snapshot
 
 This repository carries a snapshot of [ww2-fleet-core](https://github.com/animagus32/ww2-fleet-core): core-582f63ca0751. The kernel files sit at **the same relative paths**, so module references and asset manifests need no rewriting.

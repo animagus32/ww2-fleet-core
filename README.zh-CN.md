@@ -60,6 +60,13 @@ make check
 | 海战场景选题与史料索引 | [English](海战场景选题.md) | [中文](海战场景选题.zh-CN.md) |
 | 海战场景档案说明 | [English](tools/blender/ww2-naval-scenes.md) | [中文](tools/blender/ww2-naval-scenes.zh-CN.md) |
 
+## 任务技能
+
+本仓库随附两个技能，用中文书写，面向在项目工作区协作的人和智能体。它们分别记录建模方法与发布流程，让新的协作者或智能体可以接着用同一套做法。
+
+- [二战舰艇与舰载机建模](skills/ww2-naval-modeling/SKILL.md) — 新建或精修二战舰艇与舰载机的外观模型：核对时期、亚型与档案照片，交付可重建资产与同机位前后对照。
+- [二战舰队多仓发布](skills/ww2-fleet-release/SKILL.md) — 发布五个公开仓库：拆分清单、内核快照、离线展品、Pages 站点与 Release 附件的物化流程，以及双语文档约定与验收关卡。
+
 ## 内核快照
 
 本仓库携带 [ww2-fleet-core](https://github.com/animagus32/ww2-fleet-core) 的内核快照：core-582f63ca0751。内核文件按**相同相对路径**存放，因此模块引用与资源清单无需改写。
