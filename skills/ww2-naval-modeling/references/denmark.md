@@ -9,11 +9,11 @@
 | 俾斯麦号，1940 年服役典礼后甲板照、van Beek 1∶100 模型 | 实照能辨两塔层次，模型斜俯视能辨 C 塔脚下的圆端甲板和 D 塔后的宽舱盖。先连好高位塔座与甲板室，再放舱盖及舷侧索盘。 | 正侧和斜俯视同时保留塔座、上下层甲板和低塔。 |
 | 欧根亲王号，挪威修理照、Berger 1∶350 模型 | 修理后的艉视照片可看炮塔前脸。完整舰艉与两塔间的留空，另用整舰模型核对；缩短两塔间距后，再检查低塔后方木甲板的长度。 | 正俯看间距与后甲板留白，正艉看较窄的塔顶和两侧斜肩。 |
 
-原照、套件页码、各舰图版及推定见[四舰舰艉建模记录](../../../tools/blender/denmark/README.md#四舰艉部主炮塔与后甲板)。机库开口、航空甲板和前塔说明也在[同一工程文档](../../../tools/blender/denmark/README.md)。
+原照、套件页码、各舰图版及推定见[四舰舰艉建模记录](../../../tools/blender/denmark/README.zh-CN.md#四舰艉部主炮塔与后甲板)。机库开口、航空甲板和前塔说明也在[同一工程文档](../../../tools/blender/denmark/README.zh-CN.md)。
 
 ## 重建与验收入口
 
 - 在 ww2-fleet 仓库根目录，`tools/blender/denmark/ships.py` 的 `PROFILES` 定主尺度和炮位；`deck_height`、`half_beam` 给出当地甲板高程和半宽。`forecastle.py` 含共用的塔壳及前甲板造型，`quarterdeck.py` 含各舰艉部固定舾装与专有塔顶附件。修改共用塔壳时，一并复看实际调用它的艏塔和艉塔。
 - 造型函数用横向 x、朝艏 y、向上 z；`mesh.py` 写入 Blender 网格时翻转纵轴。对艉向部件，查清局部旋转和父节点再放附件。静止的甲板扶梯、固定座圈和随塔体转动的附件分开挂接。把展览部件切换到另一姿态，可发现挂错父节点、重复翻转和漂浮的问题。
-- `tools/blender/denmark/build.py` 在空场景重建四舰两机，生成原生工程和六个 GLB，并修正导出材质的颜色乘数。用独立后台 Blender 运行该脚本，局部维修可在保留仓库相对目录的工作副本里构建，再核对要交付的文件。重建命令见[工程说明](../../../tools/blender/denmark/README.md#重建与检查)。
+- `tools/blender/denmark/build.py` 在空场景重建四舰两机，生成原生工程和六个 GLB，并修正导出材质的颜色乘数。用独立后台 Blender 运行该脚本，局部维修可在保留仓库相对目录的工作副本里构建，再核对要交付的文件。重建命令见[工程说明](../../../tools/blender/denmark/README.zh-CN.md#重建与检查)。
 - 网页机位在 `lib/denmark-gallery.mjs`。舰艏用 `foredeck`，舰艉用 `quarterdeck`；为判断高差或左右不对称，可另外取固定正侧、正艉和反舷视图。打开 `denmark-fleet.html` 和 `denmark-strait.html` 检查同舰资产；运行 `rtk make check`、`rtk make denmark-fleet` 后，在断网状态从离线展览进入回放，再返回同一舰的展项。

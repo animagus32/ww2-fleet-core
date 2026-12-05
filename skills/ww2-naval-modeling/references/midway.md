@@ -8,12 +8,12 @@
 | 约克城飞行甲板上的升降机像一块贴片 | 对照原有甲板边框，平台和井口用同一轮廓。活动平台保留原木板和纹理方向，井壁与导轨留在舰体。 | 齐平时看拼缝和轮位，降下时从斜角看井壁、厚度、导轨与平台边缘。 |
 | 同一架飞机的单机展品正确，停在航母上却仍是旧外形 | 先确认亚型。F4F-4 可对照档案照 80-G-312016 与 Eduard 1∶48 早期型套件，看短舱盖、外露轮缘与折翼线；SBD-3 看镂孔板与上下翼标记。查单机与甲板停机是否各有独立的细节层。 | 正侧看短舱盖，俯视和仰视对照翼面标识，回到甲板看轮胎与轮挡接触。 |
 
-实舰档案号、比例模型及展品的来源见[中途岛逐项史料](../../../tools/blender/akagi/fleet-detail-refit/historical-review.md)。赤城照片的拍摄角度、时期和对应的模型部位见[赤城建模说明的「照片依据」](../../../tools/blender/akagi/README.md#照片依据)。
+实舰档案号、比例模型及展品的来源见[中途岛逐项史料](../../../tools/blender/akagi/fleet-detail-refit/historical-review.zh-CN.md)。赤城照片的拍摄角度、时期和对应的模型部位见[赤城建模说明的「照片依据」](../../../tools/blender/akagi/README.zh-CN.md#照片依据)。
 
 ## 重建与验收入口
 
 - 网页从 `midway-fleet.html` 和 `runtime/fleet/catalog.json` 查基础网格与叠加层。既有舰体局部精修先看 `tools/blender/akagi/fleet-detail-refit/build.py` 的 `export_detail`，它把细节变换到舰体根节点的局部空间。赤城早期原生工程以 +X 为艏、+Y 为左舷；处理其网页实例时从加载器和父节点重新核对朝向。
-- 中途岛工程有明确的上游输入。八舰细节脚本从 `small-craft-refit/akagi-tenders.blend` 生成下一版；单机与甲板停机的外形修改另见 `tools/blender/akagi/refine_exhibit_aircraft.py`。活动件拆面、压缩时保留的节点与自定义属性见[两馆活动件重建说明](../../../tools/blender/articulation/README.zh-CN.md#编辑与重建)。按本次变更选择入口，重建命令见[赤城工程说明](../../../tools/blender/akagi/README.md)。
+- 中途岛工程有明确的上游输入。八舰细节脚本从 `small-craft-refit/akagi-tenders.blend` 生成下一版；单机与甲板停机的外形修改另见 `tools/blender/akagi/refine_exhibit_aircraft.py`。活动件拆面、压缩时保留的节点与自定义属性见[两馆活动件重建说明](../../../tools/blender/articulation/README.zh-CN.md#编辑与重建)。按本次变更选择入口，重建命令见[赤城工程说明](../../../tools/blender/akagi/README.zh-CN.md)。
 - 导出后，在 `midway-fleet.html` 切换实际展项和目标近景。如果 `fleet.html` 也装配了本轮修改的资产，在该页面看一次实例的位置、方向和材质。网页资产更新后运行 `rtk make check`、`rtk make fleet-exhibit`，断网打开 `dist/midway-fleet.html` 复看同一对象。渲染影片、微缩陈列和网页展览各有自己的机位，成对截图取自同一入口。
 
 ## 炮塔转向与点击验收
