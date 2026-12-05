@@ -13,7 +13,7 @@
 ## 重建与验收入口
 
 - 网页从 `midway-fleet.html` 和 `runtime/fleet/catalog.json` 查基础网格与叠加层。既有舰体局部精修先看 `tools/blender/akagi/fleet-detail-refit/build.py` 的 `export_detail`，它把细节变换到舰体根节点的局部空间。赤城早期原生工程以 +X 为艏、+Y 为左舷；处理其网页实例时从加载器和父节点重新核对朝向。
-- 中途岛工程有明确的上游输入。八舰细节脚本从 `small-craft-refit/akagi-tenders.blend` 生成下一版；单机与甲板停机的外形修改另见 `tools/blender/akagi/refine_exhibit_aircraft.py`。活动件拆面、压缩时保留的节点与自定义属性见[两馆活动件重建说明](../../../tools/blender/articulation/README.md#编辑与重建)。按本次变更选择入口，重建命令见[赤城工程说明](../../../tools/blender/akagi/README.md)。
+- 中途岛工程有明确的上游输入。八舰细节脚本从 `small-craft-refit/akagi-tenders.blend` 生成下一版；单机与甲板停机的外形修改另见 `tools/blender/akagi/refine_exhibit_aircraft.py`。活动件拆面、压缩时保留的节点与自定义属性见[两馆活动件重建说明](../../../tools/blender/articulation/README.zh-CN.md#编辑与重建)。按本次变更选择入口，重建命令见[赤城工程说明](../../../tools/blender/akagi/README.md)。
 - 导出后，在 `midway-fleet.html` 切换实际展项和目标近景。如果 `fleet.html` 也装配了本轮修改的资产，在该页面看一次实例的位置、方向和材质。网页资产更新后运行 `rtk make check`、`rtk make fleet-exhibit`，断网打开 `dist/midway-fleet.html` 复看同一对象。渲染影片、微缩陈列和网页展览各有自己的机位，成对截图取自同一入口。
 
 ## 炮塔转向与点击验收

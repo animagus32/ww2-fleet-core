@@ -53,9 +53,16 @@ This runs the Python and Node.js tests and checks the working diff for whitespac
 
 The modelling notes record the archival basis, the reconstruction choices and the rebuild commands. The native Blender projects (`.blend`) are large and are not published with the repository; they can be rebuilt from the sources. Running the pages and exporting the offline exhibits uses the assets under `runtime/`.
 
+## Modelling notes
+
+| Document | English | 中文 |
+| --- | --- | --- |
+| Scene selection and archival index | [English](海战场景选题.md) | [中文](海战场景选题.zh-CN.md) |
+| Naval scene archive notes | [English](tools/blender/ww2-naval-scenes.md) | [中文](tools/blender/ww2-naval-scenes.zh-CN.md) |
+
 ## Kernel snapshot
 
-This repository carries a snapshot of [ww2-fleet-core](https://github.com/animagus32/ww2-fleet-core): core-364cc3a282eb. The kernel files sit at **the same relative paths**, so module references and asset manifests need no rewriting.
+This repository carries a snapshot of [ww2-fleet-core](https://github.com/animagus32/ww2-fleet-core): core-7f26e5c25ea3. The kernel files sit at **the same relative paths**, so module references and asset manifests need no rewriting.
 
 - Snapshot manifest: [vendor/core-manifest.json](vendor/core-manifest.json) (per-file sha256)
 - Shared sea textures: `runtime/fleet/`; the third-party runtime and its licences: `runtime/vendor/`
