@@ -1,0 +1,4 @@
+interface:
+  display_name: "二战舰艇与舰载机建模"
+  short_description: "依据实舰照片与比例模型精修历史舰机，并用固定机位验证可见差异"
+  default_prompt: "用 $ww2-naval-modeling 精修指定舰艇或舰载机，核对时期、外形与甲板关系，并给我看同机位前后对比。"
