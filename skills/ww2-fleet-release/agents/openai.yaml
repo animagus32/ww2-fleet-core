@@ -1,0 +1,4 @@
+interface:
+  display_name: "二战舰队 · 多仓发布"
+  short_description: "把单体工作区拆成五个公开仓库：拆分清单、内核快照、离线展品、Pages 与 Release 的物化流程，以及双语文档约定与验收关卡"
+  default_prompt: "用 $ww2-fleet-release 把当前改动发布到五个仓库：先跑 check、split-build、split-verify，确认双语文档成对后再 push，并核对线上页面与 Release 附件。"

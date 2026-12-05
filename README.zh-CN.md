@@ -62,7 +62,7 @@ make check
 
 ## 内核快照
 
-本仓库携带 [ww2-fleet-core](https://github.com/animagus32/ww2-fleet-core) 的内核快照：core-7f26e5c25ea3。内核文件按**相同相对路径**存放，因此模块引用与资源清单无需改写。
+本仓库携带 [ww2-fleet-core](https://github.com/animagus32/ww2-fleet-core) 的内核快照：core-582f63ca0751。内核文件按**相同相对路径**存放，因此模块引用与资源清单无需改写。
 
 - 快照清单：[vendor/core-manifest.json](vendor/core-manifest.json)（逐文件 sha256）
 - 共享海面贴图：`runtime/fleet/`；第三方运行库与其许可证：`runtime/vendor/`
