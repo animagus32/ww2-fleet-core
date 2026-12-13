@@ -24,7 +24,7 @@
 | [**ww2-fleet-midway**](https://github.com/animagus32/ww2-fleet-midway) | 1942 年 6 月中途岛：赤城号与约克城号三维展览、舰载机与甲板作业展示，以及可回放的单人舰队对决。 | [在线体验](https://animagus32.github.io/ww2-fleet-midway/) |
 | [**ww2-fleet-denmark**](https://github.com/animagus32/ww2-fleet-denmark) | 1941 年 5 月 24 日丹麦海峡：胡德、威尔士亲王、欧根亲王与俾斯麦的模型展览，以及按时间轴播放的交战回放。 | [在线体验](https://animagus32.github.io/ww2-fleet-denmark/) |
 | [**ww2-fleet-yamato**](https://github.com/animagus32/ww2-fleet-yamato) | 1945 年 4 月最终型的大和号：舰桥、前甲板、舰艉与水线近景，与榛名号同尺度并航对照，以及两份来源模型合建的版本。 | [在线体验](https://animagus32.github.io/ww2-fleet-yamato/) |
-| [**ww2-tank-battle**](https://github.com/animagus32/ww2-tank-battle) | 1944 年夏诺曼底：浏览器即玩的 3D 坦克对战（美/德/苏/意 4 阵营 10 款坦克、2 张可切换战场、实车引擎 Web Audio 实时合成）、10 车三维装甲展览与 54 秒果园遭遇沙盘。 | [在线体验](https://animagus32.github.io/ww2-tank-battle/) |
+| [**ww2-tank-battle**](https://github.com/animagus32/ww2-tank-battle) | 在诺曼底果园的 6 张战场上驾驶 17 款装甲车辆，或进入架空的 1937 年上海守卫苏州河。另有装甲展览、竞速和 54 秒果园遭遇短片。 | [在线体验](https://animagus32.github.io/ww2-tank-battle/) |
 
 ## 本地运行
 

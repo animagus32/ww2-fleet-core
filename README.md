@@ -24,7 +24,7 @@ This repository holds the browser kernel, shared sea textures, archival index, a
 | [**ww2-fleet-midway**](https://github.com/animagus32/ww2-fleet-midway) | Midway, June 1942: a three-dimensional exhibit of Akagi and Yorktown, carrier aircraft and flight deck operations, plus a replayable single-player fleet duel. | [Live Site](https://animagus32.github.io/ww2-fleet-midway/) |
 | [**ww2-fleet-denmark**](https://github.com/animagus32/ww2-fleet-denmark) | The Denmark Strait, 24 May 1941: a model exhibit of Hood, Prince of Wales, Prinz Eugen and Bismarck, plus a battle replay that follows the historical timeline. | [Live Site](https://animagus32.github.io/ww2-fleet-denmark/) |
 | [**ww2-fleet-yamato**](https://github.com/animagus32/ww2-fleet-yamato) | Yamato as she was in April 1945: close views of the bridge, forward deck, stern and waterline, a side-by-side comparison with Haruna at the same scale, and a version merged from two source models. | [Live Site](https://animagus32.github.io/ww2-fleet-yamato/) |
-| [**ww2-tank-battle**](https://github.com/animagus32/ww2-tank-battle) | Playable 3D WWII tank battle in the browser: 10 tanks across 4 nations (US/DE/SU/IT), 2 switchable Normandy battlefields, real-engine Web Audio synthesis, a 10-tank 3D exhibit, and a 54-second orchard encounter. | [Live Site](https://animagus32.github.io/ww2-tank-battle/) |
+| [**ww2-tank-battle**](https://github.com/animagus32/ww2-tank-battle) | Drive 17 armored vehicles across six maps in Orchard Defense or defend Suzhou Creek in an alternate 1937 Shanghai. Explore the 3D exhibit, race in the rally or watch a 54-second orchard encounter. | [Live Site](https://animagus32.github.io/ww2-tank-battle/) |
 
 ## Running locally
 
